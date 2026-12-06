@@ -50,8 +50,7 @@ Interface « Arabesque nocturne » : fond émeraude profond, or, ivoire, typogra
 ## ☕ Soutenir le projet
 Coran Streaming est **100% gratuit, sans publicité et sans paywall**. Si vous aimez l'application et souhaitez soutenir son développement (et le paiement des serveurs), vous pouvez faire un don :
 - 🎁 [Faire un don via GitHub Sponsors](https://github.com/sponsors/RogueOne124)
-- 💳 [Faire un don via PayPal](https://paypal.me/votre-lien-paypal)
-- ☕ [Offrez-moi un café sur Ko-fi](https://ko-fi.com/votre-nom-ko-fi)
+- ☕ [Offrez-moi un café sur Ko-fi]([https://ko-fi.com/rogueone124)
 
 ---
 *Développé avec ❤️ par [RogueOne124](https://github.com/RogueOne124)*
