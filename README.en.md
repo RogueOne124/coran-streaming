@@ -4,6 +4,11 @@
     ⬇️ Download APK (v0.4.8)
   </a>
 </p>
+<p align="center">
+  <a href="https://fanciful-tulumba-a92aba.netlify.app" style="display: inline-block; padding: 10px 20px; background-color: #0366d6; color: white; font-weight: bold; border-radius: 6px; text-decoration: none; font-family: sans-serif;">
+    🌐 Try the Web App (PWA)
+  </a>
+</p>
 **Quran listening, nothing else — and, around it, the voices that explain it.**
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.47.7-blue.svg?logo=flutter)](https://flutter.dev)
