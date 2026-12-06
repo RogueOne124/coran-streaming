@@ -50,8 +50,7 @@ Think of it as a **Spotify dedicated entirely to the Quran**: no music, no ads, 
 ## ☕ Support the Project
 Coran Streaming is **100% free, ad-free, and paywall-free**. If you enjoy the app and would like to support its development (and server costs), you can make a donation:
 - 🎁 [Donate via GitHub Sponsors](https://github.com/sponsors/RogueOne124)
-- 💳 [Donate via PayPal](https://paypal.me/your-paypal-link)
-- ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/your-ko-fi-name)
+- ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/rogueone124)
 
 ---
 *Developed with ❤️ by [RogueOne124](https://github.com/RogueOne124)*
