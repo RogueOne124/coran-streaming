@@ -1,5 +1,5 @@
 # 🕌 Coran Streaming
-
+[![Télécharger l'APK](https://img.shields.io/badge/⬇️_Télécharger_l'APK-v0.4.8-success?style=for-the-badge)](https://github.com/RogueOne124/coran-streaming/releases/latest)
 **Écoute du Coran, rien d'autre — et, autour, les voix qui l'expliquent.**
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.47.7-blue.svg?logo=flutter)](https://flutter.dev)
